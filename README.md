@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # India State Analysis Dashboard
 
 An interactive full-stack geospatial and statistical dashboard for exploring all **36 Indian States and Union Territories** — featuring real-world population projections, gender ratios, **Composite SEDI 2025–26** education rankings, literacy rates, NCRB crime statistics, FY 2025–26 state budgets, current Chief Ministers, official areas, district counts, 5-year trends, and iconic state landmarks.
@@ -92,3 +93,6 @@ Your live site will be available at:
 ---
 
 ## Author
+=======
+# India-State-Analysis-Dashboard
+>>>>>>> 6256ec630812793991de07241cee2c7d0c66bd08
